@@ -26,7 +26,7 @@
 
 ## **[ANEXO 1: MATRIZ DE CUMPLIMIENTO DE REQUISITOS](./EVS.ANEXO1.md)**
 
-## **[ANEXO 2: MATRIZ DE DECISIÓN](./EVS.ANEXO2.md)**
+## **[ANEXO 2: MATRIZ DE DECISIÓN](./EVS.ANEXO2)**
 
 **[volver](../home)**
 

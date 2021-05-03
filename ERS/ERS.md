@@ -34,7 +34,7 @@
 
 ## **[PRODUCTO MÍNIMO VIABLE MVP](./MVP)**
 
-**[volver](../home)**
+**[volver](../home.md)**
 
 [Subir](#top)
 

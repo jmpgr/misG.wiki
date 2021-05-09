@@ -7,13 +7,13 @@
         <th><b>Descripción</b></th> 
         <th><b>Riesgos</b></th> 
         <th><b>Dependencias</b></th> 
-        <th><b>Estimación de esfuerzo</b></th> 
+        <th><b>Estimación</b></th> 
     </tr>
     <tr> 
         <td>1</td> 
         <td>CRUD cuentas/movimientos bancarias (alta, baja, modificacion y consulta)</td>  
-        <td>cuentas compartidas<br>  usuarios/cuentas/movimientos</td> 
-        <td>2 dia</td> 
+        <td>cuentas compartidas</td> <td>usuarios/cuentas/movimientos</td> 
+        <td>2 dias</td> 
     </tr>
     <tr> 
         <td>2</td> 

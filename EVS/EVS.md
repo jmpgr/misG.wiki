@@ -1,4 +1,4 @@
-**[volver](../home)**
+**[volver](./home)**
 <a name="top"></a>
 
 # MisGastos

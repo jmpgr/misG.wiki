@@ -28,10 +28,10 @@
 
 ## **[ANEXO 2: MATRIZ DE DECISIÓN](./EVS.ANEXO2)**
 
-**[volver](../home)**
+**[volver](./home)**
 
 [Subir](#top)
 
 ---
 
-[_HOME_](../home)
+[_HOME_](./home)

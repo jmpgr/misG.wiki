@@ -1,18 +1,18 @@
-`misG  Aplicación gestión de gasto`
+# `misG  Aplicación gestión de gasto`
 
 ![](assets/img/inicial1.png)
 
 ## `INDICE`
 
-### ``[ESTUDIO DE VIABILIDAD DEL SISTEMA](./EVS/EVS)
+### `[ESTUDIO DE VIABILIDAD DEL SISTEMA](./EVS/EVS)`
 
-### ``[ESPECIFICACIÓN DE REQUISITOS DEL SW](./ERS/ERS)
+### `[ESPECIFICACIÓN DE REQUISITOS DEL SW](./ERS/ERS)`
 
-### ``(PREPRODUCCIÓN)
+### `(PREPRODUCCIÓN)`
 
-##### ``PRIMER SPRINT
+##### `PRIMER SPRINT`
 
-##### ``SEGUNDO SPRINT
+##### `SEGUNDO SPRINT`
 
-### ``(PRODUCCIÓN) 
+### `(PRODUCCIÓN) `
 

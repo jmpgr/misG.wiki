@@ -1,4 +1,4 @@
-# MisGastos
+# MisG 
 
 
 ## INDICE
@@ -7,11 +7,11 @@
 
 ### [ESPECIFICACIÓN DE REQUISITOS DEL SW](./ERS/ERS)
 
-### PREPRODUCCIÓN
+### (PREPRODUCCIÓN)
 
 ##### PRIMER SPRINT
 
 ##### SEGUNDO SPRINT
 
-### PRODUCCIÓN 
+### (PRODUCCIÓN) 
 

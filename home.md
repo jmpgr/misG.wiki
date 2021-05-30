@@ -1,4 +1,4 @@
-# `misG  Aplicación gestión de gasto`
+# `misGastos  Aplicación gestión de gasto`
 
 ![](assets/img/inicial1.png)
 
